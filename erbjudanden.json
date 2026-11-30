@@ -1,33 +1,19 @@
 {
-  "week": 48,
-  "valid": "23-29 nov (v. 48)",
-  "updated": "mån 23 nov",
+  "week": 49,
+  "valid": "30 nov-6 dec (v. 49)",
+  "updated": "mån 30 nov",
   "missing": [],
   "deals": [
     {
       "stores": [
-        "hemkop-torget",
-        "hemkop-kvarnkullen"
+        "ica-kronan"
       ],
       "cat": "Kyckling och kött",
-      "name": "Svensk majskycklingbröstfilé, Garant ca 750 g",
-      "price": "139 kr/kg",
-      "ord": "Ord. 173,40 kr/kg. Medlemspris",
+      "name": "Kycklingbröstfilé, ICA Gott Liv ca 1260 g",
+      "price": "89 kr/kg",
+      "ord": "Ord. 125,85 kr/kg",
       "why": "Kycklingbröst är magert och ger mycket protein i en liten portion.",
-      "tip": "Skär i små bitar och stek eller koka mjukt så blir det lätt att tugga.",
-      "st": "bra",
-      "url": "https://www.hemkop.se/erbjudanden"
-    },
-    {
-      "stores": [
-        "ica-kronan"
-      ],
-      "cat": "Kyckling och kött",
-      "name": "Kycklinginnerfilé eller lårfilé, Kronfågel 700 g (fryst)",
-      "price": "2 för 110 kr",
-      "ord": "Ord. 65,95-74,50 kr. Max 1 köp/hushåll",
-      "why": "Innerfilé är mör och mager, ett bra proteinval.",
-      "tip": "Välj innerfilé. Lårfilé är fetare. Frys i portioner om ca 100 g.",
+      "tip": "Stort paket: dela i portioner om ca 100 g och frys.",
       "st": "bra",
       "url": "https://www.ica.se/erbjudanden/ica-supermarket-kronan-1004463/"
     },
@@ -36,11 +22,37 @@
         "ica-kronan"
       ],
       "cat": "Kyckling och kött",
-      "name": "Fläskfilé, ICA ca 500 g",
-      "price": "149 kr/kg",
-      "ord": "Ord. 177,95 kr/kg",
-      "why": "Fläskfilé är en av de magraste delarna av grisen och blir mör om den inte steks för länge.",
-      "tip": "Skiva tunt och stek kort, eller tillaga hel i ugn till 65 grader.",
+      "name": "Lövbiff av innanlår, ICA ca 450 g",
+      "price": "225 kr/kg",
+      "ord": "Ord. 255,95 kr/kg",
+      "why": "Innanlår är en mager bit nötkött, men rött kött kan vara segt att tugga.",
+      "tip": "Stek mycket kort, skär i små bitar och tugga noga.",
+      "st": "mattlig",
+      "url": "https://www.ica.se/erbjudanden/ica-supermarket-kronan-1004463/"
+    },
+    {
+      "stores": [
+        "ica-kronan"
+      ],
+      "cat": "Fisk",
+      "name": "Torskfilé i bitar, Royal Greenland 375 g (fryst)",
+      "price": "2 för 150 kr",
+      "ord": "Ord. 107,00 kr. Max 1 köp/hushåll",
+      "why": "Torsk är mager vit fisk som är mjuk och lätt att äta.",
+      "tip": "Ugnsbaka bitarna direkt från frysen med lite citron.",
+      "st": "bra",
+      "url": "https://www.ica.se/erbjudanden/ica-supermarket-kronan-1004463/"
+    },
+    {
+      "stores": [
+        "ica-kronan"
+      ],
+      "cat": "Fisk",
+      "name": "Lutfisk, Skärhamns ca 1000 g",
+      "price": "109 kr/kg",
+      "ord": "Ord. 142,00-145,75 kr/kg",
+      "why": "Lutfisk är mager vit fisk med mjuk konsistens som är lätt att äta.",
+      "tip": "Hoppa över fläsk och ta bara lite sås.",
       "st": "bra",
       "url": "https://www.ica.se/erbjudanden/ica-supermarket-kronan-1004463/"
     },
@@ -49,51 +61,39 @@
         "hemkop-torget",
         "hemkop-kvarnkullen"
       ],
-      "cat": "Kyckling och kött",
-      "name": "Svensk kycklinglårfilé, Kronfågel 900 g",
-      "price": "99,00 kr",
-      "ord": "Ord. 145,00 kr. Medlemspris",
-      "why": "Saftigt och proteinrikt, men lite fetare än bröstfilé.",
-      "tip": "Skär bort synligt fett och ät små portioner.",
+      "cat": "Fisk",
+      "name": "Kallrökt lax, Harbour Salmon Co. 300 g",
+      "price": "79,95 kr",
+      "ord": "Ord. 84,95-86,95 kr. Medlemspris",
+      "why": "Lax ger bra protein men är fetare än vit fisk.",
+      "tip": "Ät små portioner, till exempel på knäcke.",
       "st": "mattlig",
       "url": "https://www.hemkop.se/erbjudanden"
     },
     {
       "stores": [
-        "ica-kronan"
-      ],
-      "cat": "Fisk",
-      "name": "Torskryggfilé MSC, Findus 420 g (fryst)",
-      "price": "119 kr",
-      "ord": "Ord. 167,50 kr. Stammispris, max 2 köp/hushåll",
-      "why": "Torsk är mager vit fisk som är mjuk och lätt att äta.",
-      "tip": "Ugnsbaka direkt från frysen, gärna med citron och örter.",
-      "st": "bra",
-      "url": "https://www.ica.se/erbjudanden/ica-supermarket-kronan-1004463/"
-    },
-    {
-      "stores": [
-        "ica-kronan"
-      ],
-      "cat": "Fisk",
-      "name": "Stora skalade räkor, ICA 400 g (frysta)",
-      "price": "2 för 130 kr",
-      "ord": "Ord. 89,95 kr",
-      "why": "Räkor är magra och proteinrika och kräver inget tillagande.",
-      "tip": "Tina i kylen och ät utan majonnäs, till exempel med keso eller sallad.",
-      "st": "bra",
-      "url": "https://www.ica.se/erbjudanden/ica-supermarket-kronan-1004463/"
-    },
-    {
-      "stores": [
-        "ica-kronan"
+        "hemkop-torget",
+        "hemkop-kvarnkullen"
       ],
       "cat": "Mejeri och ost",
       "name": "Hushållsost, Arla ca 1,1-2,2 kg",
-      "price": "69 kr/kg",
-      "ord": "Ord. 113,95-114,95 kr/kg. Stammispris",
-      "why": "Ost ger protein, men erbjudandet gäller flera fetthalter.",
-      "tip": "Välj 17 % och skiva tunt. Bitar kan frysas.",
+      "price": "85 kr/kg",
+      "ord": "Ord. 113,00-115,00 kr/kg. Medlemspris",
+      "why": "Ost ger protein, men fetare sorter kan vara tunga för magen.",
+      "tip": "Välj den magra varianten 17 % om den finns.",
+      "st": "mattlig",
+      "url": "https://www.hemkop.se/erbjudanden"
+    },
+    {
+      "stores": [
+        "ica-kronan"
+      ],
+      "cat": "Frukt, bär och grönt",
+      "name": "Blåbär i ask, ICA 125 g",
+      "price": "25 kr",
+      "ord": "Ord. 32,00 kr",
+      "why": "Bär är ett bättre val än annan frukt, men blåbär är lite sötare än hallon.",
+      "tip": "Strö några bär över kvarg eller naturell yoghurt.",
       "st": "mattlig",
       "url": "https://www.ica.se/erbjudanden/ica-supermarket-kronan-1004463/"
     },
@@ -102,11 +102,51 @@
         "ica-kronan"
       ],
       "cat": "Frukt, bär och grönt",
-      "name": "Broccoli, ICA 500 g",
+      "name": "Plommontomater i ask, ICA 500 g",
+      "price": "20 kr/st",
+      "ord": "Ord. 30,75-32,00 kr. Stammispris",
+      "why": "Tomater är saftiga och fräscha och ger smak till maten.",
+      "tip": "",
+      "st": "bra",
+      "url": "https://www.ica.se/erbjudanden/ica-supermarket-kronan-1004463/"
+    },
+    {
+      "stores": [
+        "hemkop-torget",
+        "hemkop-kvarnkullen"
+      ],
+      "cat": "Frukt, bär och grönt",
+      "name": "Babyplommontomater 500 g",
+      "price": "34,95 kr",
+      "ord": "Ord. 37,95-39,95 kr",
+      "why": "Små tomater är lätta att ta en i taget som tilltugg.",
+      "tip": "",
+      "st": "bra",
+      "url": "https://www.hemkop.se/erbjudanden"
+    },
+    {
+      "stores": [
+        "ica-kronan"
+      ],
+      "cat": "Frukt, bär och grönt",
+      "name": "Finbladiga sallater i påse, ICA 65 g",
+      "price": "2 för 24 kr",
+      "ord": "Ord. 16,00-20,95 kr",
+      "why": "Sallad och babyspenat ger grönt till måltiden.",
+      "tip": "Babyspenat går också bra att röra ner i varm mat.",
+      "st": "bra",
+      "url": "https://www.ica.se/erbjudanden/ica-supermarket-kronan-1004463/"
+    },
+    {
+      "stores": [
+        "ica-kronan"
+      ],
+      "cat": "Frukt, bär och grönt",
+      "name": "Ekologiska morötter, ICA 1 kg",
       "price": "15 kr",
-      "ord": "Ord. 28,50 kr",
-      "why": "Grönsak med fibrer som blir mjuk och lätt att äta när den kokas.",
-      "tip": "Koka eller ånga tills den är mjuk.",
+      "ord": "Ord. 21,85 kr",
+      "why": "Morötter blir mjuka och lätta att äta när de kokas eller ugnsrostas.",
+      "tip": "Koka eller rosta tills de är mjuka.",
       "st": "bra",
       "url": "https://www.ica.se/erbjudanden/ica-supermarket-kronan-1004463/"
     },
@@ -115,24 +155,11 @@
         "ica-kronan"
       ],
       "cat": "Frukt, bär och grönt",
-      "name": "Brysselkål i påse, ICA 500 g",
-      "price": "15 kr",
-      "ord": "Ord. 22,95-29,75 kr",
-      "why": "Grön grönsak som passar bra till kyckling och fisk.",
-      "tip": "Koka mjuk och börja med små mängder, kål kan ge gaser.",
-      "st": "bra",
-      "url": "https://www.ica.se/erbjudanden/ica-supermarket-kronan-1004463/"
-    },
-    {
-      "stores": [
-        "ica-kronan"
-      ],
-      "cat": "Frukt, bär och grönt",
-      "name": "Kastanjechampinjoner i ask, ICA 250 g",
-      "price": "20 kr",
-      "ord": "Ord. 24,85 kr",
-      "why": "Svamp ger smak och fyllighet utan att tynga magen.",
-      "tip": "Stek i lite olja och blanda i kycklinggrytan.",
+      "name": "Röd spetspaprika, ICA 200 g",
+      "price": "18 kr",
+      "ord": "Ord. 21,95 kr",
+      "why": "Paprika ger färg och smak till maten.",
+      "tip": "Tunna skivor är lättare att tugga.",
       "st": "bra",
       "url": "https://www.ica.se/erbjudanden/ica-supermarket-kronan-1004463/"
     },
@@ -142,11 +169,11 @@
         "hemkop-kvarnkullen"
       ],
       "cat": "Frukt, bär och grönt",
-      "name": "Champinjoner, Garant 250 g",
+      "name": "Broccoli, Garant 250 g",
       "price": "10,00 kr",
-      "ord": "Ord. 18,95 kr",
-      "why": "Billig svamp som ger smak åt magra rätter.",
-      "tip": "Skiva tunt och stek mjukt.",
+      "ord": "Ord. 15,95-17,95 kr",
+      "why": "Broccoli är ett bra grönt tillbehör till fisk och kyckling.",
+      "tip": "Ånga tills den är mjuk.",
       "st": "bra",
       "url": "https://www.hemkop.se/erbjudanden"
     },
@@ -156,54 +183,40 @@
         "hemkop-kvarnkullen"
       ],
       "cat": "Frukt, bär och grönt",
-      "name": "Grön zucchini, ca 360 g",
-      "price": "10,00 kr",
-      "ord": "Ord. 14,95 kr",
-      "why": "Mild grönsak som blir mjuk och lätt att äta.",
-      "tip": "Riv i färs eller stek i skivor.",
-      "st": "bra",
-      "url": "https://www.hemkop.se/erbjudanden"
-    },
-    {
-      "stores": [
-        "hemkop-torget",
-        "hemkop-kvarnkullen"
-      ],
-      "cat": "Frukt, bär och grönt",
-      "name": "Röd spetspaprika, 200 g",
-      "price": "20,00 kr",
-      "ord": "Ord. 22,95 kr",
-      "why": "Söt och mild paprika som passar till det mesta.",
-      "tip": "Ugnsrosta så blir den mjukare för magen.",
-      "st": "bra",
-      "url": "https://www.hemkop.se/erbjudanden"
-    },
-    {
-      "stores": [
-        "hemkop-torget",
-        "hemkop-kvarnkullen"
-      ],
-      "cat": "Frukt, bär och grönt",
-      "name": "Potatis, Garant 900 g",
-      "price": "15,00 kr",
-      "ord": "Ord. 24,95 kr. Medlemspris",
-      "why": "Kokt potatis är mild för magen och passar till fisk och kyckling.",
-      "tip": "Ät en liten portion och låt proteinet komma först på tallriken.",
+      "name": "Wokgrönsaker, Findus 450-600 g (fryst)",
+      "price": "24,00 kr",
+      "ord": "Ord. 27,39 kr. Medlemspris",
+      "why": "Frysta grönsaker är enkla att ta lite i taget.",
+      "tip": "Välj en sort utan sås.",
       "st": "bra",
       "url": "https://www.hemkop.se/erbjudanden"
     },
     {
       "stores": [
         "ica-kronan"
+      ],
+      "cat": "Frukt, bär och grönt",
+      "name": "Frysta ärtor, ICA 600 g",
+      "price": "2 för 30 kr",
+      "ord": "Ord. 19,95 kr",
+      "why": "Ärtor ger både grönt och lite protein.",
+      "tip": "Ta en liten mängd i taget direkt ur frysen.",
+      "st": "bra",
+      "url": "https://www.ica.se/erbjudanden/ica-supermarket-kronan-1004463/"
+    },
+    {
+      "stores": [
+        "hemkop-torget",
+        "hemkop-kvarnkullen"
       ],
       "cat": "Skafferi",
-      "name": "Tomatpuré, Mutti 130 g eller 185 g",
-      "price": "2 för 35 kr",
-      "ord": "Ord. 21,70-23,60 kr",
-      "why": "Ger mycket tomatsmak åt grytor och såser utan grädde.",
-      "tip": "Rör ut i grytan med lite vatten i stället för gräddsås.",
+      "name": "Ekologiska bönor, kikärtor, linser, Zeta 380/230 g",
+      "price": "12,00 kr",
+      "ord": "Ord. 16,04-16,98 kr. Medlemspris",
+      "why": "Baljväxter ger protein och fibrer.",
+      "tip": "Börja med små mängder och skölj bönorna före användning.",
       "st": "bra",
-      "url": "https://www.ica.se/erbjudanden/ica-supermarket-kronan-1004463/"
+      "url": "https://www.hemkop.se/erbjudanden"
     }
   ],
   "avoid": [
@@ -211,30 +224,38 @@
       "stores": [
         "ica-kronan"
       ],
-      "name": "Yoghurt Original och Mini, Yoggi 1000 g",
-      "why": "Smaksatt yoghurt med tillsatt socker som kan ge dumpning. Välj naturell yoghurt eller kvarg."
+      "name": "Proteinyoghurt, Lindahls 1000 g",
+      "why": "Erbjudandet gäller bara smaksatta sorter. Välj hellre naturell kvarg eller yoghurt."
     },
     {
       "stores": [
         "ica-kronan"
       ],
-      "name": "Juice och smoothie, Innocent",
-      "why": "Mycket fruktsocker i flytande form, en vanlig orsak till dumpning."
+      "name": "Fruktdryck, Proviva 1 liter",
+      "why": "Fruktdryck är söt dryck som kan ge dumpning."
     },
     {
       "stores": [
         "hemkop-torget",
         "hemkop-kvarnkullen"
       ],
-      "name": "Fruktdryck, Proviva 1 l",
-      "why": "Ser nyttig ut men är en söt fruktdryck som kan ge dumpning."
+      "name": "Juice, Brämhults 850 ml",
+      "why": "Juice har mycket fruktsocker och kan ge dumpning."
+    },
+    {
+      "stores": [
+        "hemkop-torget",
+        "hemkop-kvarnkullen"
+      ],
+      "name": "Granola och müsli, Paulúns",
+      "why": "Ser nyttigt ut, men flingor och granola passar inte efter en bypass."
     },
     {
       "stores": [
         "ica-kronan"
       ],
-      "name": "Russin, Sun Maid 500 g",
-      "why": "Torkad frukt är koncentrerat socker och kan ge dumpning."
+      "name": "Sill i glas, ICA",
+      "why": "Inlagd sill ligger i söt lag."
     }
   ]
 }
